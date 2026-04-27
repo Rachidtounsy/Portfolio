@@ -164,7 +164,7 @@ if (isset($_SESSION['messageStatus'])) {
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-content">
-            <a href="index.php" class="logo">RACHID-<span>TOUNSY.</span></a>
+            <a href="index.php" class="logo">RACHID -<span>TOUNSY.</span></a>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
